@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Pra Você ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:radial-gradient(circle at top,#2b0000,#0a0000,#000);
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    overflow:hidden;
+}
+
+.card{
+    background:rgba(255,255,255,0.06);
+    padding:45px;
+    border-radius:22px;
+    max-width:800px;
+    text-align:center;
+    backdrop-filter:blur(14px);
+    box-shadow:0 0 40px rgba(255,0,0,0.15);
+}
+
+h1{
+    font-size:2.6rem;
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.15rem;
+    line-height:1.9;
+    color:#ffe4e6;
+}
+
+.decl{
+    margin-top:20px;
+}
+
+h2{
+    margin-top:30px;
+    font-size:1.7rem;
+    color:white;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ff4d6d,#ff1744);
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.heart{
+    position:absolute;
+    color:#ff1e56;
+    animation: subir 6s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(100vh) scale(0.5);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-10vh) scale(1.3);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💖 Pra Você 💖</h1>
+
+<div class="decl">
+
+<p>
+Eu poderia começar isso de mil formas diferentes,
+mas vou ser direto com o que eu sinto.
+</p>
+
+<p>
+Você entrou na minha vida de um jeito simples,
+mas ficou de uma forma que eu não esperava.
+</p>
+
+<p>
+Hoje, você não é só alguém especial…
+você é a pessoa que eu penso sem perceber,
+e que faz tudo parecer mais leve quando aparece.
+</p>
+
+<p>
+Eu gosto de como tudo com você parece natural.
+Sem esforço, sem pressa, sem exagero.
+Só verdadeiro.
+</p>
+
+<p>
+E eu não quero que isso fique só na ideia.
+Quero viver isso de verdade.
+</p>
+
+</div>
+
+<h2>❤️ Quer namorar comigo? ❤️</h2>
+
+<p>manda sua resposta no Instagram 👇</p>
+
+<button onclick="instagram()">
+Responder no Instagram 💌
+</button>
+
+</div>
+
+<script>
+
+function instagram(){
+const user = "kevzh021";
+window.open(`https://instagram.com/${user}`, "_blank");
+}
+
+function coracao(){
+const h = document.createElement("div");
+h.classList.add("heart");
+h.innerHTML = "❤️";
+h.style.left = Math.random()*100+"vw";
+h.style.fontSize = (Math.random()*20+15)+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+}
+
+setInterval(coracao,300);
+
+</script>
+
+</body>
+</html>
